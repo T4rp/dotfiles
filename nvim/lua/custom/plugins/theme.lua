@@ -14,7 +14,7 @@ local THEMES = {
         name = "moonfly",
         priority = 1000,
         config = function()
-            -- vim.g.moonflyTransparent = true
+            vim.g.moonflyTransparent = true
             vim.g.moonflyUndercurls = false
             vim.cmd.colorscheme("moonfly")
         end,
